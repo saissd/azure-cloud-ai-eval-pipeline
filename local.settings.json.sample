@@ -1,0 +1,13 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "SERVICE_BUS_CONNECTION_STRING": "<set-in-env>",
+    "SERVICE_BUS_QUEUE_NAME": "jobs",
+    "AZURE_STORAGE_CONNECTION_STRING": "<set-in-env>",
+    "MODEL_BLOB_CONTAINER": "models",
+    "MODEL_BLOB_PATH": "models/model.pkl",
+    "RESULTS_CONTAINER": "results"
+  }
+}
